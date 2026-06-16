@@ -79,16 +79,6 @@ public class MovimientosServiceImplements implements MovimientoService {
     }
 
     @Override
-    public void transferencia(long cuentaOrigen, long cuentaDestino, double monto) throws CantidadNegativaException, NoAlcanzaException, CuentaNoEncontradaException, ClienteNoExistsException {
-        Cuenta cuentaDelOrigen = verificarCuenta(cuentaOrigen);
-        Cuenta cuentaDestinatario = verificarCuenta(cuentaDestino);
-
-        retiro(cuentaDelOrigen.getNumeroCuenta(), monto);
-        depositar(cuentaDestinatario.getNumeroCuenta(), monto);
-
-    }
-
-    @Override
     public double consultaSaldo(long numeroCuenta) throws CuentaNoEncontradaException {
         Cuenta cuenta = verificarCuenta(numeroCuenta);
         return cuenta.getSaldo();

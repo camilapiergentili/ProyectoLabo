@@ -9,4 +9,5 @@ import java.util.List;
 public interface CuentaService {
     void darAltaCuenta(CuentaDto cuentaDto, long dni) throws CuentaAlreadyExistsException, TipoCuentaNotSupportedException, TipoCuentaAlreadyExistsException, ClienteNoExistsException;
     List<Cuenta> listCuentasByCliente(long dniTitular) throws CuentaNoEncontradaException;
+    Cuenta buscarCuentaPorNumero(long numeroCuenta) throws CuentaNoEncontradaException;
 }

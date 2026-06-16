@@ -4,6 +4,7 @@ import are.edu.utn.frbb.tup.sistemasBancarios.controller.dto.CuentaDto;
 import are.edu.utn.frbb.tup.sistemasBancarios.controller.validations.ValidationInput;
 import are.edu.utn.frbb.tup.sistemasBancarios.model.Cuenta;
 import are.edu.utn.frbb.tup.sistemasBancarios.model.exception.*;
+import are.edu.utn.frbb.tup.sistemasBancarios.service.CuentaService;
 import are.edu.utn.frbb.tup.sistemasBancarios.service.implementation.CuentaServiceImplementation;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.http.HttpStatus;
@@ -18,7 +19,7 @@ import java.util.List;
 public class CuentaController {
 
     @Autowired
-    CuentaServiceImplementation cuentaService;
+    CuentaService cuentaService;
 
     @Autowired
     ValidationInput validationInput;

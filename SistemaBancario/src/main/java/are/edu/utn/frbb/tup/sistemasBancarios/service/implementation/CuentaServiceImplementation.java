@@ -70,6 +70,7 @@ public class CuentaServiceImplementation implements CuentaService {
         cuentaDao.save(cuenta);
     }
 
+    @Override
     public Cuenta buscarCuentaPorNumero(long numeroCuenta) throws CuentaNoEncontradaException {
         Cuenta cuenta = cuentaDao.find(numeroCuenta, true);
         if(cuenta == null){

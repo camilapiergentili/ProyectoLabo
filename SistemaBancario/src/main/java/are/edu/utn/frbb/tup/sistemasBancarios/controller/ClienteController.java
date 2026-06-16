@@ -7,6 +7,7 @@ import are.edu.utn.frbb.tup.sistemasBancarios.model.exception.ClienteAlreadyExis
 import are.edu.utn.frbb.tup.sistemasBancarios.model.exception.ClienteNoExistsException;
 import are.edu.utn.frbb.tup.sistemasBancarios.model.exception.CuentaNoEncontradaException;
 import are.edu.utn.frbb.tup.sistemasBancarios.model.exception.UnderageException;
+import are.edu.utn.frbb.tup.sistemasBancarios.service.ClienteService;
 import are.edu.utn.frbb.tup.sistemasBancarios.service.implementation.ClienteServiceImplementation;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.http.HttpStatus;
@@ -19,7 +20,7 @@ import org.springframework.web.context.request.WebRequest;
 public class ClienteController {
 
     @Autowired
-    ClienteServiceImplementation clienteService;
+    ClienteService clienteService;
 
     @Autowired
     ValidationInput validationInput;

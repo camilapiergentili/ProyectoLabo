@@ -14,7 +14,6 @@ public interface MovimientoService {
     void realizarMovimiento(Movimientos movimientos, Cuenta cuenta) throws CuentaNoEncontradaException;
     public void retiro(long numeroCuenta, double monto) throws CantidadNegativaException, NoAlcanzaException, CuentaNoEncontradaException, ClienteNoExistsException;
     public void depositar(long numeroCuenta, double monto) throws CantidadNegativaException, CuentaNoEncontradaException, ClienteNoExistsException;
-    void transferencia(long cuentaOrigen, long cuentaDestino, double monto) throws CantidadNegativaException, NoAlcanzaException, CuentaNoEncontradaException, ClienteNoExistsException;
     double consultaSaldo(long numeroCuenta) throws CuentaNoEncontradaException;
 
 }
